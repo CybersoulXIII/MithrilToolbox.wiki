@@ -1,0 +1,2 @@
+Container-type file used in the console releases of the game. Each file is accompanied by an equally named CSH file (which may have included the packed files' names, but those were stripped).
+There's no filename or file type information inside Archived Files, so the file extension is derived from the file magic when unpacking.
