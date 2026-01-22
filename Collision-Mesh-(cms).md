@@ -12,5 +12,5 @@ This game (or the engine itself) uses the Bullet physics library to handle the p
 * Bounding tree (Bullet Physics data)
 * Boundaries (min, max)
 * Physical material index count
-* Physical material names 
+* Physical material name buffer 
 ## Conversion-related information
