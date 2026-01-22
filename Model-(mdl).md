@@ -1,5 +1,18 @@
 ## Format-related information
 This file type contains mesh data and bone data (if the mesh is skinned). Both texture and material data are stored externally in other file types.
+### File structure
+* Header
+* Table of Contents
+* Joint name buffer
+* Bone index buffer
+* Bone buffer
+* Local matrices
+* World matrices
+* Meshes (descriptor blocks)
+* Mesh groups (descriptor blocks)
+* Vertex buffer
+* Index buffer
+* Vertex attributes buffer (descriptor blocks)
 ### Visibility grouping
 The game meshes contain a value that can make them visible or hidden. The most notorious example of this would be the Lann and Reynn gauntlets, which only appear in battle. Their models actually contain two versions of the arm (unarmed and with equipment), and have a visibility value (exposed as a Custom Property called VISNUM in the GLTF export) of 100 and 101, which by game code makes them toggeable. The rest of meshes of their models have the value of 0 (which means always visible).
 
